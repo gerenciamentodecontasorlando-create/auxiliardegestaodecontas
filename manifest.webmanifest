@@ -1,0 +1,20 @@
+{
+  "name": "BTX Vault — Organizador Premium",
+  "short_name": "BTX Vault",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050708",
+  "theme_color": "#18c964",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

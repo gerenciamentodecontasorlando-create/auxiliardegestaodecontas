@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="260" viewBox="0 0 980 260">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18c964" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#00ff9d" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="980" height="260" rx="26" fill="#060809"/>
+  <g opacity="0.35">
+    <path d="M40 40H340M40 80H420M40 120H300M40 160H460M40 200H360" stroke="#1b2a20" stroke-width="2"/>
+    <path d="M940 40H640M940 80H560M940 120H680M940 160H520M940 200H620" stroke="#1b2a20" stroke-width="2"/>
+  </g>
+  <g filter="url(#glow)">
+    <rect x="330" y="55" width="320" height="150" rx="18" fill="#050708" stroke="url(#g)" stroke-width="3"/>
+    <rect x="355" y="80" width="270" height="100" rx="14" fill="#070b0a" stroke="#12301e" stroke-width="2"/>
+    <circle cx="380" cy="105" r="6" fill="#18c964"/>
+    <circle cx="600" cy="155" r="6" fill="#18c964"/>
+  </g>
+  <g opacity="0.75" stroke="#18c964" stroke-width="3">
+    <path d="M330 75H250M330 105H210M330 135H180M330 165H210M330 195H250"/>
+    <path d="M650 75H730M650 105H770M650 135H800M650 165H770M650 195H730"/>
+  </g>
+  <text x="60" y="95" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="900" fill="#e8fff2">BTX Vault</text>
+  <text x="60" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#9fe9c4">Organizador offline: contas • senhas • notas • arquivos • compromissos</text>
+  <text x="60" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#6bcf9c">PWA • autosave • backup • relatórios em PDF</text>
+</svg>

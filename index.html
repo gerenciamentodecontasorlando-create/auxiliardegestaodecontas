@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#18c964"/>
+  <link rel="manifest" href="./manifest.webmanifest"/>
+  <link rel="icon" href="./assets/icon-192.png"/>
+  <link rel="stylesheet" href="./css/app.css"/>
+  <title>BTX Vault — Organizador Premium</title>
+</head>
+<body>
+  <div class="mobilebar">
+    <button class="btn secondary" id="btnMenu">☰</button>
+    <div style="font-weight:950;">BTX Vault</div>
+    <div style="flex:1;"></div>
+    <button class="btn good" id="btnInstall" style="display:none;">Baixar app</button>
+  </div>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="./assets/btx-logo.svg" alt="BTX Vault Premium"/>
+      </div>
+
+      <div class="nav" id="nav">
+        <button data-view="dashboard" class="active"><span>Dashboard</span><span class="badge" id="bdDash">Hoje</span></button>
+        <button data-view="contas"><span>Contas</span><span class="badge" id="bdBills">0</span></button>
+        <button data-view="compromissos"><span>Compromissos</span><span class="badge" id="bdEvents">0</span></button>
+        <button data-view="notas"><span>Bloco de notas</span><span class="badge" id="bdNotes">0</span></button>
+        <button data-view="arquivos"><span>Arquivos</span><span class="badge" id="bdFiles">0</span></button>
+        <button data-view="cofre"><span>Cofre (senhas)</span><span class="badge">Seguro</span></button>
+        <button data-view="relatorios"><span>Relatórios</span><span class="badge">PDF</span></button>
+        <button data-view="sobre"><span>Sobre</span><span class="badge">Info</span></button>
+        <button data-view="config"><span>Config</span><span class="badge">Pro</span></button>
+      </div>
+
+      <div class="small muted" style="margin-top:14px;">
+        <hr class="sep"/>
+        <div><strong>Offline-first</strong> • memória confiável (IndexedDB)</div>
+        <div>Backup/restore • PWA • layout premium</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <div class="h1" id="title">Dashboard</div>
+          <div class="muted small" id="subtitle">Organize a vida: contas, notas, arquivos e compromissos — tudo offline.</div>
+        </div>
+        <div class="actions">
+          <button class="btn secondary" id="btnWhats">WhatsApp</button>
+          <button class="btn secondary" id="btnBackup">Backup</button>
+          <button class="btn secondary" id="btnRestore">Restaurar</button>
+          <button class="btn good" id="btnQuick">+ Captura rápida</button>
+        </div>
+      </div>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- PDF vendor opcional (coloque em /vendor e descomente) -->
+  <!-- <script src="./vendor/html2pdf.bundle.min.js"></script> -->
+
+  <script src="./js/db.js"></script>
+  <script src="./js/crypto.js"></script>
+  <script src="./js/reports.js"></script>
+  <script src="./js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+  </script>
+</body>
+</html>

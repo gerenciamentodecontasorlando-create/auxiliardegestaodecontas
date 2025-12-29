@@ -1,0 +1,44 @@
+
+:root{
+  --paper-w: 210mm;
+  --paper-h: 297mm;
+  --m: 14mm;
+  --frame: 1px;
+  --ink: #0b0f0c;
+  --muted: #2c3b33;
+  --line: #d7e6dd;
+  --accent: #18c964;
+}
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; font-family: Arial, Helvetica, sans-serif; color:var(--ink); }
+.btx-page{
+  width: var(--paper-w);
+  min-height: var(--paper-h);
+  background:#fff;
+  margin: 10px auto;
+  padding: var(--m);
+  position: relative;
+  overflow: hidden;
+}
+.btx-frame{ position:absolute; inset: var(--m); border: var(--frame) solid var(--line); border-radius: 12px; pointer-events:none; }
+.btx-doc{
+  position:relative;
+  min-height: calc(var(--paper-h) - (var(--m)*2));
+  display:flex; flex-direction:column;
+  gap: 8mm; padding: 8mm;
+}
+.btx-header{ display:flex; justify-content:space-between; gap: 8mm; border-bottom: 1px solid var(--line); padding-bottom: 6mm; }
+.btx-brand{ font-weight:900; letter-spacing:.3px; }
+.btx-title{ text-align:center; font-size:18pt; font-weight:900; letter-spacing:.6px; margin-top:2mm; }
+.btx-meta{ text-align:right; font-size:10pt; color:var(--muted); line-height:1.5; }
+.btx-body{ flex:1; font-size:11pt; line-height:1.45; }
+.btx-h3{ margin: 0 0 4mm 0; font-size: 11.5pt; font-weight: 900; }
+.btx-box{ border:1px solid var(--line); border-radius: 12px; padding: 6mm; margin: 0 0 6mm 0; }
+.btx-table{ width:100%; border-collapse:collapse; font-size:10.5pt; }
+.btx-table th{ text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+.btx-table td{ padding:6px 8px; border-bottom:1px solid #eef6f1; }
+.btx-footer{ border-top: 1px solid var(--line); padding-top: 6mm; display:flex; justify-content:space-between; color:var(--muted); font-size:9.5pt; }
+.btx-mark{ position:absolute; right: calc(var(--m) + 6mm); bottom: calc(var(--m) + 5mm); font-size:9pt; color:var(--muted); display:flex; gap:2mm; align-items:center;}
+.btx-mark .dot{ width:6px; height:6px; border-radius:50%; background:var(--accent); }
+@page{ size:A4; margin:0; }
+@media print{ .btx-page{ margin:0; } }
